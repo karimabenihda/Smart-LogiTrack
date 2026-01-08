@@ -1,11 +1,11 @@
 # Airflow DB
+
 psycopg2-binary
 fastparquet
+seaborn
+Spark
+pyspark
 
-# Spark
-# pyspark
-
-pandas==2.0.3 
-pyarrow==12.0.1
-numpy
-scikit-learn
+# pandas 
+# numpy
+# scikit-learn
